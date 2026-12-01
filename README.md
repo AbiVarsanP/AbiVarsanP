@@ -45,6 +45,14 @@ Completed a self-paced 10-week Cloud & DevOps learning roadmap covering AWS fund
 
 Aspiring Cloud Engineer / Junior DevOps Engineer, looking to apply my practical skills, continue learning, and contribute to real-world cloud infrastructure and automation projects.
 
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AbiVarsanP&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AbiVarsanP&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=AbiVarsanP&theme=tokyonight)
+
 ### 📫 Connect With Me
 
 - GitHub: https://github.com/AbiVarsanP
