@@ -1,73 +1,50 @@
-<h1 align="center">Hi there, I'm Abi Varsan P 👋</h1>
+# Hi, I'm AbiVarsan 👋
 
-<p align="center">
-  <em>Aspiring Full-Stack Developer • Java Enthusiast • Web Development Learner</em>
-</p>
+### Cloud & DevOps Learner | AWS | Docker | Kubernetes | Terraform
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AbiVarsanP&style=flat-square&color=blue" alt="Profile views"/>
-</p>
+I'm passionate about Cloud Computing and DevOps, with hands-on experience building, deploying, and managing cloud infrastructure through practical projects.
 
----
+I recently completed my **10-week Cloud & DevOps Internship — Beginner to Job-Ready**, focusing on AWS, Infrastructure as Code, containerization, CI/CD, and Kubernetes.
 
-## 📌 Profile Overview
+### 🛠️ Technical Skills
 
-Welcome to my GitHub profile repository.  
-This README gives a complete and simple overview of who I am, what I am learning, and the technologies I work with.
+- **Cloud:** AWS (EC2, S3, IAM, VPC, RDS, Lambda, CloudWatch, ECR)
+- **DevOps:** Docker, Docker Compose, Kubernetes, Terraform
+- **CI/CD:** Git, GitHub, GitHub Actions
+- **Programming:** Python, Flask
+- **Operating Systems:** Linux, Windows
+- **Networking:** VPC, Subnets, Routing, Security Groups
 
----
+### 🚀 Featured Projects
 
-## 🙋‍♂️ About Me
+**1. AWS Cloud Deployment & CI/CD Automation Capstone**
+- Built and containerized a Flask application using Docker.
+- Automated Docker image builds and pushes to Amazon ECR using GitHub Actions.
+- Used AWS OIDC for secure authentication.
+- Provisioned AWS infrastructure using Terraform.
+- Deployed and monitored the application using EC2 and CloudWatch.
 
-- 👀 Interested in **coding** and **web development**
-- 🌱 Currently learning **Full-Stack Development** and **Java**
-- 💡 Exploring new technologies and building practical projects
-- 🎯 Focused on improving problem-solving and development skills
+**2. Docker & Kubernetes Practice**
+- Built and managed Docker images and containers.
+- Practiced Docker Compose, volumes, and networking.
+- Deployed applications using Kubernetes Deployments, Services, and Ingress.
 
----
+**3. Terraform Infrastructure Automation**
+- Provisioned AWS infrastructure using reusable Terraform configurations.
+- Practiced variables, outputs, modules, and infrastructure drift detection.
 
-## 🛠️ Tech Stack
+### 📚 Learning Journey
 
-### Languages & Web Technologies
+Completed a self-paced 10-week Cloud & DevOps learning roadmap covering AWS fundamentals, networking, security, Docker, CI/CD, Terraform, Kubernetes, monitoring, and an end-to-end capstone project.
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-</p>
+### ✍️ Technical Article
 
----
+[Building an AWS Cloud Deployment Pipeline Using Docker, Terraform and GitHub Actions](https://builder.aws.com/content/3Msio4xDO1lKtUlU7UxJNnj2ZlU/building-an-aws-cloud-deployment-pipeline-using-docker-terraform-and-github-actions)
 
-## 📊 GitHub Analytics
+### 🎯 Career Goal
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AbiVarsanP&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbiVarsanP&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="160"/>
-</p>
+Aspiring Cloud Engineer / Junior DevOps Engineer, looking to apply my practical skills, continue learning, and contribute to real-world cloud infrastructure and automation projects.
 
----
+### 📫 Connect With Me
 
-## 🚀 Current Learning Path
-
-- Full-Stack Development fundamentals
-- Java programming and backend concepts
-- Better project structure and clean coding practices
-
----
-
-## 🔗 Contact
-
-<p>
-  <a href="mailto:website2k5@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-</p>
-
-📫 Email: **website2k5@gmail.com**
-
----
-
-<p align="center">
-  Thanks for visiting my profile! ⭐
-</p>
+- GitHub: https://github.com/AbiVarsanP
